@@ -4,8 +4,8 @@
    - Change the file name below to match it
    ========================================================= */
 const SONG = {
-  src: "music/song.mp3",     // <-- your file name
-  title: "Our song"          // <-- name shown in the player
+  src: "APO Hiking Society - When I Met You (Official Lyric Video).mp3",
+  title: "When I Met You"
 };
 
 const $ = (id) => document.getElementById(id);
