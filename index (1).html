@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For Jessa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="dust" aria-hidden="true"></canvas>
+
+  <!-- Envelope -->
+  <main class="scene" id="scene">
+    <button class="envelope" id="envelope" aria-label="Open the letter for Jessa">
+      <span class="env-back"></span>
+      <span class="env-paper"></span>
+      <span class="env-front"></span>
+      <span class="env-flap"></span>
+      <span class="seal">J</span>
+    </button>
+    <p class="hint" id="hint">for jessa &mdash; tap to open</p>
+  </main>
+
+  <!-- Letter -->
+  <article class="letter-wrap" id="letterWrap" aria-hidden="true">
+    <div class="letter" id="letter">
+      <p class="greeting reveal">My dearest Jessa,</p>
+
+      <p class="reveal">I don't know how to start this without sounding smaller than what I feel, so I'll say it plainly: I love you. Not in a loud way, not in a passing way. In the quiet, steady way that shows up every single day and stays.</p>
+
+      <p class="reveal">I want you to know that you are safe with me. Whatever kind of day you're having, whatever you're carrying, you never have to pretend to be okay around me. I'm not going anywhere when things get heavy. I'd rather sit in the hard moments with you than celebrate the good ones without you.</p>
+
+      <p class="reveal quote">You are not too much. You are not too little. You are exactly the person I choose, again and again.</p>
+
+      <p class="reveal">On the days you doubt yourself, please remember how I see you: the way you laugh when you think nobody's looking, the way you care about people without being asked, the way you make an ordinary day feel softer just by being in it. That is who you are to me, and nothing in the world can change it.</p>
+
+      <p class="reveal">I'll keep trying to be better for you: more patient, more present, more honest. I won't promise I'll be perfect, but I promise I'll always show up, always listen, and always come back to you with love.</p>
+
+      <p class="reveal">Thank you for being my peace, my favorite person, and my home. Whatever comes next, I want to face it holding your hand.</p>
+
+      <p class="reveal closing">Forever yours,</p>
+      <p class="reveal signature">Jae</p>
+      <p class="reveal ps">P.S. Press play. This song is for you, too.</p>
+    </div>
+  </article>
+
+  <!-- Music player -->
+  <div class="player" id="player" aria-label="Music player">
+    <button class="play-btn" id="playBtn" aria-label="Play song">
+      <svg viewBox="0 0 24 24" class="icon-play"><path d="M8 5v14l11-7z"/></svg>
+      <svg viewBox="0 0 24 24" class="icon-pause"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+    </button>
+    <div class="track">
+      <span class="track-title" id="trackTitle">Our song</span>
+      <div class="bar" id="bar"><span class="bar-fill" id="barFill"></span></div>
+    </div>
+    <label class="pick" title="Choose a song from your device">
+      <svg viewBox="0 0 24 24"><path d="M12 3v12.2A4 4 0 1 0 14 19V7h4V3z"/></svg>
+      <input type="file" id="songPicker" accept="audio/*" hidden>
+    </label>
+  </div>
+
+  <audio id="audio" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
